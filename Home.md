@@ -16,7 +16,7 @@ MCAtlas has a unique economy based on gold ingots. There are no player-based ban
 ## Joining an Existing Town
 Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on MCAtlas.
 
-In order to join an existing Town, you must ask around in the community. Towns are always seeking new players because it allows the Town mayor to expand with more claims.
+In order to join an existing Town, you must ask around in the community. A Town mayor or assistant has to invite you to their town. Towns are always seeking new players because it allows the Town mayor to expand with more claims.
 
 ## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
