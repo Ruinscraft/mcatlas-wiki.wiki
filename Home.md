@@ -6,7 +6,7 @@ Connect to MCAtlas with `play.mcatlas.net`. Add this as a server to your Minecra
 ## After Joining
 Once you have logged on to MCAtlas for the first time, you are spawned randomly on a map of the Earth. You can locate where on Earth you are by visiting https://mcatlas.net/map
 
-MCAtlas is based on Towns and Nations using the popular plugin, Towny. You are encouraged to either join an existing town or create your own. There is no other way to protect land other than towns.
+MCAtlas is based on Towns and Nations using the popular plugin, Towny. You are encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
 ## Economy
 MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. So keep them in a safe place (like a locked chest!)
