@@ -11,6 +11,11 @@ MCAtlas is based on Towns and Nations using the popular plugin, Towny. You are e
 ## Economy
 MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. So keep them in a safe place (like a locked chest!)
 
+## Joining an Existing Town
+Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on MCAtlas.
+
+In order to join an existing Town, you must ask around in the community. Towns are always seeking new players because it allows the Town mayor to expand with more claims.
+
 ## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
 
