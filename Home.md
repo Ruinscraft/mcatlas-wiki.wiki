@@ -1,6 +1,9 @@
-Welcome to the MCAtlas Wiki! Here you will find all of the information you need to get started on the server and master all of its features!
+# Getting started on MCAtlas
 
-### Getting Started
-Start off by connecting to the server via **play.mcatlas.net**.
+## Joining
+Connect to MCAtlas with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
 
-working on this, dw
+## After Joining
+Once you have logged on to MCAtlas for the first time, you are spawned randomly on a map of the Earth. You can locate where on Earth you are by visiting https://mcatlas.net/map
+
+
