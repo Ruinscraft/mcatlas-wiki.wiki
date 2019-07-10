@@ -8,6 +8,8 @@ Once you have logged on to MCAtlas for the first time, you are spawned randomly 
 
 MCAtlas is based on Towns and Nations using the popular plugin, Towny. You are encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
+Make sure to familiarize yourself with the rules! https://mcatlas.net/rules
+
 ## Economy
 MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. So keep them in a safe place (like a locked chest!)
 
