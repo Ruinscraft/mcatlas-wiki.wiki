@@ -4,9 +4,9 @@
 Connect to MCAtlas with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
 
 ## After Joining
-Once you have logged on to MCAtlas for the first time, you are spawned randomly on a map of the Earth. You can locate where on Earth you are by visiting https://mcatlas.net/map
+When you first log on to MCAtlas, you're spawned randomly on a map of the Earth. You can locate where on Earth you are by visiting https://mcatlas.net/map
 
-MCAtlas is based on Towns and Nations using the popular plugin, Towny. You are encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
+MCAtlas features Towns and Nations using the popular plugin, Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
 Make sure to familiarize yourself with the rules! https://mcatlas.net/rules
 
@@ -21,6 +21,6 @@ In order to join an existing Town, you must ask around in the community. A Town 
 ## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
 
-Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation.
+Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation. To create a town, use the command `/t new <townname>`. It will deduct the 100 gold ingots from your inventory automatically.
 
-To create a town, use the command `/t new <townname>`. It will deduct the 100 gold ingots from your inventory automatically.
+Make sure to have some extra gold, because it costs 2 gold a day to upkeep your town! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep.
