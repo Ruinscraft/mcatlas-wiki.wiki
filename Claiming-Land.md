@@ -1,4 +1,3 @@
-# Claiming Land
 
 ## Single Chunk
 
