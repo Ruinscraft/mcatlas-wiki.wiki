@@ -1,5 +1,5 @@
 
-## Single Chunk
+## How to Claim a Chunk
 
  Claiming land is something that can be done by users in a town with the rank of Assistant or Mayor. Each claim costs the town 10 gold. If you want to see information about your town size, nation bonus, and home coordinates, type `/t`.
 
@@ -7,7 +7,7 @@
 
 * *COMING SOON*: `/town claim outpost`- Claims a chunk for your town that is not attached to your original town claim. Useful for gaining easy access to different areas across the map!
 
-## Multiple Chunks
+## How to Claim Multiple Chunks
 
 Typing the command `/town claim ?` ingame shows all of the subcommands of /town claim. On MCAtlas, these subcommands include: 
    
