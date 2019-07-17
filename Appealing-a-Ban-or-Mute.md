@@ -1,1 +1,1 @@
-Appealing a Ban or Mute
+To appeal a ban or mute, you can create a thread in the [Ban Appeals](https://ruinscraft.com/forums/ban-appeals/) section of the Ruinscraft forums. Note that it may take a while before a staff member gets to accepting or denying your appeal.
