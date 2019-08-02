@@ -1,0 +1,1 @@
+Locking a Chest/Furnace/Door/etc
