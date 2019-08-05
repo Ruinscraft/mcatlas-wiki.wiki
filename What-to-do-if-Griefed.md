@@ -1,3 +1,0 @@
-In the case you get griefed, please reference our [guide on how to report somebody](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Reporting-a-Player). Please only use this if mods and admins are currently offline. However if you see a mod or admin in game, feel free to send them a private message with /msg (player) (message).
-
-**PLEASE NOTE:** Helpers do not have the ability to handle griefs. Do _NOT_ contact them.
