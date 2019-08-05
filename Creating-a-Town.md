@@ -1,4 +1,3 @@
-## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
 
 Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation. To create a town, use the command `/t new <townname>`. It will deduct the 100 gold ingots from your inventory automatically.
