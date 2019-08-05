@@ -1,1 +1,1 @@
-In the case you get griefed, please reference our
+In the case you get griefed, please reference our [guide on how to report somebody](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Reporting-a-Player).
