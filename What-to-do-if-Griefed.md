@@ -1,1 +1,1 @@
-What to do if Griefed
+In the case you get griefed, please reference our
