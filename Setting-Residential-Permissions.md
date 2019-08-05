@@ -1,1 +1,0 @@
-Setting Residential Permissions
