@@ -8,4 +8,4 @@ First we need to cover the rules of PvP on McAtlas; these rules apply at all tim
 **PLEASE NOTE:** All rules still apply in wilderness (PvP is not allowed in wilderness).
 
 ## How does PvP work in towns?
-PvP can be enabled and disabled by the town Mayor. All rules still apply with in town claims.
+PvP can be enabled and disabled by the town Mayor. All rules still apply with in town claims. To use the command, type, '/t toggle pvp'.
