@@ -1,1 +1,1 @@
-Town Permissions
+As a Mayor, you are able to set town permissions. This can change permissions for residents, allies, and outsiders wether you would allow them to build
