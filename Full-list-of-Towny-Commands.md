@@ -11,7 +11,7 @@
 
 /t claim - Mayor command to claim the townblock in which you stand for your town.
 
-/t claim outpost - Claims an outpost for your town.
+**COMING SOON** /t claim outpost - Claims an outpost for your town.
 
 /t unclaim - Mayor command to unclaim the townblock in which you stand.
 
@@ -19,7 +19,7 @@
 
 /t withdrawal {$} - Removes money from townbank.
 
-/t outpost {number} - Teleports to an outpost.
+**COMING SOON** /t outpost {number} - Teleports to an outpost.
 
 /t rank {add/remove} - {playername} {VIP/Helper/Assistant} - Grants or removes a rank to a resident of the town.
 
@@ -33,7 +33,7 @@
 
 /t set name {name} - Change your town's name.
 
-/t set outpost - Sets a townblock as an outpost.
+**COMING SOON** /t set outpost - Sets a townblock as an outpost.
 
 /t set perm {resident/ally/outsider} {build/destroy/switch/itemuse} {on/off} - Gives permissions to build/destroy/switch/itemuse (It's recommended to turn build and destroy off for outsiders to prevent griefing).
 
