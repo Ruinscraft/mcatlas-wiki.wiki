@@ -1,6 +1,8 @@
-To appeal a ban or mute, you can create a thread in the [Ban Appeals](https://ruinscraft.com/forums/ban-appeals/) section of the Ruinscraft forums. Note that it may take a while before a staff member gets to accepting or denying your appeal.
+### Appealing a Ban or Mute
 
-If you feel you have been wrongfully banned/permanently muted, please note that all staff require strong evidence for a ban/permanent mute and a strong case will be required as to why we should accept your appeal.
+If you feel that you have been wrongfully punished, a staff member was abusive, the rule was too vague, or the punishment was fair but you have since learned your lesson, you may create a ban appeal. 
 
-In the case you have been banned/muted for a long period of time and would like to return to the server, make sure to include you accepted your punishment and were guilty of your actions.
+To appeal, create a thread in the [Ban Appeals](https://ruinscraft.com/forums/ban-appeals/) section of the Ruinscraft Forums. You must follow the [official guidelines.](https://ruinscraft.com/threads/guide-how-to-create-a-ban-appeal.49/) It may take a while before you receive a response to your appeal.
+
+When appealing, include your full username, the reason for your ban, and explanation for why you think this ban is unfair or how you have changed and learned your lesson since then. Do not lie or make excuses.
 
