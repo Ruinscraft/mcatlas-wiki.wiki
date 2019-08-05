@@ -1,3 +1,4 @@
-To grow your town with the help of other players, you can invite people to your town. When doing so you can also set their permissions [here](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Town-Permissions).
+To grow your town with the help of other players, you can invite people to your town. If you would like to invite another player, use the command '/t invite (playername)'.
 
-If you would like to invite another player, use the command '/t invite (playername)'.
+For a in depth guide on how to set player permissions, click here.
+For a in depth guide on how to set player roles, click here.
