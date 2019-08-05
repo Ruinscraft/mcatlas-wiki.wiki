@@ -1,24 +1,11 @@
-### When reporting a player, there a 2 different ways to do so.
+### Reporting a Rule-Breaker
 
-### 1. Discord [#report-and-help](https://discord.gg/RPhxB6w) text channel
-### 2. [Ruinscraft Forum (User Reports)](https://ruinscraft.com/forums/user-reports/)
+There are three main ways to report a violation of the rules.
 
-Reporting players is a way for players to get self justice when other players break server rules. Reporting players is only necessary if staff were unavailable to handle the situation at the present time.
+1. #reports-and-help text channel in the [Ruinscraft Discord](https://discord.gg/hFz6By8)
+2. User Reports page on the [Ruinscraft Forums](https://ruinscraft.com/forums/user-reports/)
+3. Directly contacting a [Staff Member](https://ruinscraft.com/members/?type=staff)
 
+Before reporting, be sure to check which rule is in violation, and whether or not the incident was already handled by a staff member. When reporting, ensure that you provide uncropped and unedited screenshot or video evidence, the username of the player in question, and the rule that was broken.
 
-***
-
-
-Reporting in the Discord [#report-and-help](https://discord.gg/RPhxB6w), is often a quick and easy way to report a player. This channel is very often checked by staff, due to the channel being used very often for reports; therefore, the situation will often be handled quickly.
-
-
-***
-
-
-Reporting a player on the [Ruinscraft Forum (User Reports)](https://ruinscraft.com/forums/user-reports/) page is uncommon, although there are no issues with doing so. Often you can expect a wait of up to 12 hours for the situation to be handled.
-
-
-***
-
-
-Once you have reported a player via the Discord [#report-and-help](https://discord.gg/RPhxB6w) text channel or the [Ruinscraft Forum (User Reports)](https://ruinscraft.com/forums/user-reports/) page, you will either receive a reply or a green tick to say it has been handled. If you have not received any of this, don't stress.
+After reporting, an available staff member with the proper permissions will handle the situation. It may take some time for your report to get handled. Once your report has been dealt with, a staff member will either react to your report with a green check mark on [Discord](https://discord.gg/hFz6By8), a response and "Accepted" tag on the [Forums](https://ruinscraft.com/forums/user-reports/), or a personal verification if you directly contacted a staff member.
