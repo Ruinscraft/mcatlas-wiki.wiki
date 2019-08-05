@@ -1,6 +1,5 @@
-Gold Ingots are the currency on MCAtlas. There are no player banks or vaults (except for Town and Nation banks). The money is physical Gold Ingot items.
+### How to Get Gold
 
-In order to get Gold Ingots, you can either:
-- mine them just like normal Minecraft
-- vote for 15 gold [here](https://mcatlas.net/vote)
-- sell items to other players to get gold (trade at your own risk).
+Gold ingots are the currency on MCATLAS. Unlike other servers, the currency is physical, requiring you to be smart about protecting your items! There is no way for a player to deposit gold into a personal bank, although you can keep your gold safe by depositing it into Town and Nation banks. 
+
+To obtain gold, you can mine, [vote](https://mcatlas.net/vote) for 15 gold ingots per vote, or sell and trade with other players.
