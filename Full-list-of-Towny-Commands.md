@@ -21,7 +21,7 @@
 
 /t outpost {number} - Teleports to an outpost.
 
-/t rank {add/remove} - {playername} {Builder/Recruiter/Assistant} - Grants or removes a rank to a resident of the town.
+/t rank {add/remove} - {playername} {VIP/Helper/Assistant} - Grants or removes a rank to a resident of the town.
 
 /t set board {message} - Sets message seen by residents upon logging in.
 
@@ -87,7 +87,7 @@
 
 /n add {town} .. {town} - Invites/Adds a town to your nation.
 
-/n kick {town} .. {town} - Removes a thot from your nation.
+/n kick {town} .. {town} - Removes a player from your nation.
 
 /n delete {nation} - Deletes your nation.
 
