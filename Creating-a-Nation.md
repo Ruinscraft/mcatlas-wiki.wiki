@@ -1,4 +1,4 @@
-## Creating a Nation
+
 You've decided you want to create your own Nation. Great! It will cost you, however.
 
 Creating a town costs 1000 gold ingots which you must have in your inventory at the time of creation. To create a nation, you must already be a mayor for an existing town; also, to use the command `/n new <nationname>`. It will deduct the 1000 gold ingots from your inventory automatically.
