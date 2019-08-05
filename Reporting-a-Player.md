@@ -1,4 +1,4 @@
-### Reporting a Rule-Breaker
+### Reporting a Player
 
 There are three main ways to report a violation of the rules.
 
