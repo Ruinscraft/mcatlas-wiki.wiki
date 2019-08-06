@@ -1,3 +1,4 @@
-Inviting other towns to your nation, can often be beneficial for making a stronger nation; more players, more gold, more resources. It can allow people to work together as one.
+## Inviting Towns 
+Inviting other towns to your nation can often be beneficial for making a stronger nation. More players means more gold, and more gold means more resources and claims. Unified nations are encouraged over unorganized groups of towns!
 
-To invite towns to your nation, use the command, '/n add (townname) '.
+To invite towns to your nation, use the command, `/n add (townname).
