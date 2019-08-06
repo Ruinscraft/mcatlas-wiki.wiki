@@ -7,3 +7,5 @@ Creating a town costs 100 gold ingots which you must have in your inventory at t
 Make sure to have some extra gold in your town bank, because it costs 2 gold a day to upkeep your town! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep.
 
 Upkeep is taken each day at on a timer at roughly 1:30 PM EST. If you do not have enough gold ingots in your Town or Nation bank when upkeep is taken, your Town or Nation will fall into ruin.
+
+For instructions on how to populate your town, [click here](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Inviting-People-to-Your-Town)
