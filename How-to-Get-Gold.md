@@ -1,4 +1,4 @@
-## How to Get Gold
+## Getting Gold
 
 Gold ingots are the currency on MCAtlas. Unlike other servers, the currency is physical, requiring you to be smart about protecting your items! There is no way for a player to deposit gold into a personal bank, although you can keep your gold safe by depositing it into Town and Nation banks. 
 
