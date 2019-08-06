@@ -1,4 +1,4 @@
-### Appealing a Ban or Mute
+## Appealing a Ban or Mute
 
 If you feel that you have been wrongfully punished, a staff member was abusive, the rule was too vague, or the punishment was fair but you have since learned your lesson, you may create a ban appeal. 
 
