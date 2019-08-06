@@ -1,7 +1,7 @@
 ## About Locking Blocks
 Block-locking is made possible by the Lockette plugin. This plugin allows members to lock blocks such as chests, furnaces, doors, and trapdoors. A block can be locked by right-clicking on the block that you want locked with a sign in your hand. 
 
-## Locking an Item for Yourself
+## Single-Player Locking
 To lock the item hold a sign in your hand and right-click on the item you wish to be locked. You will receive a message confirming the item is locked, now only you have access.
 
 ## Adding Players
