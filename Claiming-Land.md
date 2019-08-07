@@ -5,7 +5,7 @@
 
 * `/town claim` - Claims a 16x16 "chunk" from any area in the wilderness for your town! Keep in mind that town claims must be connected to each other. 
 
-* *COMING SOON*: `/town claim outpost`- Claims a chunk for your town that is not attached to your original town claim. Useful for gaining easy access to different areas across the map!
+* _COMING SOON_: `/town claim outpost`- Claims a chunk for your town that is not attached to your original town claim. Useful for gaining easy access to different areas across the map!
 
 ## How to Claim Multiple Chunks
 
