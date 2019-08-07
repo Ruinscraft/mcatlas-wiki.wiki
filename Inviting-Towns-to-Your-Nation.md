@@ -3,4 +3,4 @@ Inviting other towns to your nation can often be beneficial for making a stronge
 
 To invite towns to your nation, use the command, `/n add (townname).`
 
-A town can then accept your request by typing `/accept (nationname).`
+A town can then accept your request by typing `/t invite accept (nationname)`
