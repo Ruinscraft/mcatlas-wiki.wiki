@@ -4,3 +4,6 @@ Inviting other towns to your nation can often be beneficial for making a stronge
 To invite towns to your nation, use the command, `/n add (townname).`
 
 A town can then accept your request by typing `/t invite accept (nationname)`
+
+### Other Information
+If you would like to talk to your fellow nation members, toggle nation chat using `/nc`.
