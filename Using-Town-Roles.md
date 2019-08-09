@@ -1,4 +1,4 @@
-## Town Roles Overview
+# Town Roles Overview
 Throughout your town, you are allowed to add or remove players to town roles. To add or remove players to roles, use the command `/t rank add/remove (playername)`. There are a total of three town roles excluding the mayor: Assistant, Helper and VIP.
 
 To change the mayor, use the command `/t set mayor (playername)`(you can not get mayor back unless given by new mayor).
@@ -6,16 +6,21 @@ To change the mayor, use the command `/t set mayor (playername)`(you can not get
 **PLEASE NOTE:** Only town mayors can add/remove players from ranks
 
 
-### Rank Permissions
-Mayor: Gives all town mayor permissions.
+## Rank Permissions
+### Mayor: Gives all town mayor permissions.
 
-Assistant: AWAITING PERMISSION CHART
+### Assistant: AWAITING PERMISSION CHART
 
-Helper: AWAITING PERMISSION CHART
+### Helper
+The Helper town role has the following permissions:
+* towny.claimed.townowned.switch.* - This allows the player to use any chests in claimed plots.
 
-VIP: AWAITING PERMISSION CHART
+### VIP 
+The VIP town role has the following permissions:
+* towny.cheat.bypass - This allows the player to fly & etc inside the town regions.
 
-### Mayor Titles
+Default: 
+## Mayor Titles
 Depending on the amount of players a town has, a mayor gets a different title, these titles go as follows:
 * Hermit (1 player in town)
 * Chief (2-4 players in town)
