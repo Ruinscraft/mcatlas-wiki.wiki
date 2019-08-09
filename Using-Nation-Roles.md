@@ -14,13 +14,13 @@ Assistant: AWAITING PERMISSION CHART
 
 Helper: AWAITING PERMISSION CHART
 
-## Mayor Titles
+## King Titles
 Depending on the amount of players a nation has, a king gets a different title and the nation gets a nation bonus (increase in town claims), the title and nation bonus go as follows:
 
-Leader (1-9 player in nation) & 10 nation bonus
-Count (10-19 players in nation) & 20 nation bonus
-Duke (20-29 players in nation) & 40 nation bonus
-King (30-39 players in nation) & 60 nation bonus
-Emperor (40-59 players in nation) & 80 nation bonus
-God Emperor (60-99 players in nation) & 125 nation bonus
-Mighty (100-? players in town) & 150 nation bonus
+* Leader (1-9 player in nation) & 10 nation bonus
+* Count (10-19 players in nation) & 20 nation bonus
+* Duke (20-29 players in nation) & 40 nation bonus
+* King (30-39 players in nation) & 60 nation bonus
+* Emperor (40-59 players in nation) & 80 nation bonus
+* God Emperor (60-99 players in nation) & 125 nation bonus
+* Mighty (100-? players in town) & 150 nation bonus
