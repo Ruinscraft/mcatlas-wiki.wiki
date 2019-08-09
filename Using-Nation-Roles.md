@@ -6,3 +6,10 @@ To change the king, use the command `/n set king (playername)`(you can not get k
 To change the city's capital, use the command `/n set capital (townname)` this will make the mayor of the new capital king.
 
 PLEASE NOTE: Only nation kings can add/remove players from ranks
+
+## Rank Permissions
+King: Gives all nation king permissions.
+
+Assistant: AWAITING PERMISSION CHART
+
+Helper: AWAITING PERMISSION CHART
