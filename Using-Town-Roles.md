@@ -14,3 +14,15 @@ Assistant: AWAITING PERMISSION CHART
 Helper: AWAITING PERMISSION CHART
 
 VIP: AWAITING PERMISSION CHART
+
+### Mayor Titles
+Depending on the amount of players a town has, a mayor gets a different title, these titles go as follows:
+* Hermit (1 player in town)
+* Chief (2-4 players in town)
+* Baron Von (5-9 players in town)
+* Viscount (10-19 players in town)
+* Count Von (20-29 players in town)
+* Earl (30-39 players in town) 
+* Duke (40-49 players in town)
+* Lord (50-99 players in town)
+* Megaman (100+ players in town) 
