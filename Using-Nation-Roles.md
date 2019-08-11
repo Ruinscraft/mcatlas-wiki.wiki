@@ -27,7 +27,7 @@ PLEASE NOTE: Only nation kings can add/remove players from ranks
 * `towny.nation.spawn.nation` - Allows the player to teleport to their nation spawn.
 * `towny.nation.spawn.ally` - Allows the player to teleport to towns in a allied nation.
 * `towny.town.spawn.nation` - Allows the player to teleport to other towns in the nation
-* `towny.chat.nation`
+* `towny.chat.nation` - Allows the player to talk in nation chat.
 
 ## King Titles
 Depending on the amount of players a nation has, a king gets a different title and the nation gets a nation bonus (increase in town claims), the title and nation bonus go as follows:
