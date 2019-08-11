@@ -10,3 +10,5 @@ A town can then accept your request by typing `/t invite accept (nationname)` or
 ### Other Information
 If you would like to talk to your fellow nation members, toggle nation chat using `/nc`.
 
+For a in-depth guide on how to set player roles in the nation, click here.
+
