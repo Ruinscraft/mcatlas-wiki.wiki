@@ -9,6 +9,8 @@
 
 `/t spawn` - Teleports you to your town's spawn.
 
+`/t spawn (townname)` - Teleports you to a town. You can only teleport to towns which are in your nation or in a allied nation or the town is public.
+
 `/t claim` - Mayor command to claim the townblock in which you stand for your town.
 
 **COMING SOON** `/t claim outpost` - Claims an outpost for your town.
