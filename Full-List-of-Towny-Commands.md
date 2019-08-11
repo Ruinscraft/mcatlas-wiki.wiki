@@ -106,3 +106,5 @@
 `/nc` - Put in front of text to speak with members of your nation only, or without text afterwards to enter the channel.
 
 `/global` - Put in front of text to speak in globalchat, or without text afterwards to enter the channel.
+
+`/chat` - Allows you to disable chat channels, as of right now it can only disable private messages.
