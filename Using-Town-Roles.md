@@ -7,7 +7,15 @@ To change the mayor, use the command `/t set mayor (playername)`(you can not get
 
 
 ## Rank Permissions
-### Mayor: Gives all town mayor permissions.
+### Mayor:
+* `towny.tax_exempt` - This exempts the player from paying taxes.
+* `towny.command.towny.top` - This allows the player to see the top towns.
+* `towny.command.town.*` - This allows the player to do everything related to the town.
+* `towny.command.plot.*` - This allows the player to do everything related to plots in the town.
+* `towny.claimed.owntown.*` - This allows the player to build, destroy, switch and use items in the town without limitations in permissions.
+* `towny.command.nation.new` - This allows the player to create a new nation.
+* `towny.command.nation.leave` - This allows the player to leave a nation.
+* `towny.outlaw.jailer` - This allows the player to jail an outlaw.
 
 ### Assistant: 
 * `towny.tax_exempt` - This allows the player not to pay taxes.
@@ -19,7 +27,7 @@ To change the mayor, use the command `/t set mayor (playername)`(you can not get
 * `towny.command.town.rank.helper` - This allows the player to grant helper rank to town residents.
 * `towny.command.town.withdraw` - This allows the player to withdraw gold from the town bank.
 * `towny.outlaw.jailer` - This allows the player to jail someone.
-* `towny.claimed.owntown.*` - This allows the player to build, destroy, switch and use items in the town without limitations posed by the mayor.
+* `towny.claimed.owntown.*` - This allows the player to build, destroy, switch and use items in the town without limitations in permissions.
 
 ### Helper
 The Helper town role has the following permissions:
@@ -29,7 +37,22 @@ The Helper town role has the following permissions:
 The VIP town role has the following permissions:
 * `towny.cheat.bypass` - This allows the player to fly & etc inside the town regions.
 
-Default: 
+### Default:
+* `towny.command.resident.*` - This allows the player to do all resident commands.
+* `towny.command.plot.claim` - This allows the player to claim a town plot.
+* `towny.command.plot.unclaim` - This allows the player to unclaim a town plot.
+* `towny.command.plot.forsale` - This allows the player to set a plot for sale.
+* `towny.command.plot.notforsale` - This allows the player to set a plot not for sale.
+* `towny.command.plot.toggle.*` - This allows the player to toggle pvp, fire spread and mob spawning in their plot.
+* `towny.command.plot.set.perm` - This allows the player to toggle building, destroying, switching and item use in their plot.
+* `towny.command.plot.set.reset` - This allows the player to reset their plot back to the default plot.
+* `towny.command.town.online` - This allows the player to see who is online in their town.
+* `towny.command.town.leave` - This allows the player to leave the town.
+* `towny.command.town.deposit` - This allows the player to deposit gold into the town.
+* `towny.town.spawn.town` - This allows the player to go to their town spawn.
+* `towny.town.spawn.ally` - This allows the player to go to the town spawn of the nation's allies & other towns in the nation.
+* `towny.chat.town` - This allows the player to talk in town chat.
+
 ## Mayor Titles
 Depending on the amount of players a town has, a mayor gets a different title and a town gets a claim bonus, these titles go as follows:
 * Hermit (1 player in town) & 0 town bonus
