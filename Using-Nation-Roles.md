@@ -1,4 +1,4 @@
-## Using Nation Roles
+# Using Nation Roles
 Throughout your nation, you are allowed to add or remove players to town roles. To add or remove players to roles, use the command /n rank add/remove (playername). There are a total of two nation roles excluding the king: Assistant and Helper.
 
 To change the king, use the command `/n set king (playername)`(you can not get king back unless given by new king).
@@ -8,11 +8,26 @@ To change the city's capital, use the command `/n set capital (townname)` this w
 PLEASE NOTE: Only nation kings can add/remove players from ranks
 
 ## Rank Permissions
-King: Gives all nation king permissions.
+### King:
+*  `towny.command.nation.*` - Allows the king to do all commands related to the nation.
 
-Assistant: AWAITING PERMISSION CHART
+### Assistant:
+* `towny.command.nation.rank.helper` - Allows the player to give the nation helper rank to other players.
+* `towny.command.nation.invite.add` - Allows the player to invite towns to the nation.
+* `towny.command.nation.ally.*` - Allows the player to declare allies for the nation.
+* `towny.command.nation enemy` - Allows the player to declare enemies for the nation.
+* `towny.command.nation.withdraw` - Allows the player to withdraw gold from the nation bank.
 
-Helper: AWAITING PERMISSION CHART
+### Helper:
+* `towny.command.nation.add` - Allows the player to invite new towns to the nation
+
+### Default:
+* `towny.command.nation.online` - Allows the player to do /n online and see who is online in their nation.
+* `towny.command.nation.deposit` - Allows the player to deposit gold into the nation bank.
+* `towny.nation.spawn.nation` - Allows the player to teleport to their nation spawn.
+* `towny.nation.spawn.ally` - Allows the player to teleport to towns in a allied nation.
+* `towny.town.spawn.nation` - Allows the player to teleport to other towns in the nation
+* `towny.chat.nation`
 
 ## King Titles
 Depending on the amount of players a nation has, a king gets a different title and the nation gets a nation bonus (increase in town claims), the title and nation bonus go as follows:
