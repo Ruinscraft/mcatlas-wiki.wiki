@@ -39,4 +39,4 @@ Depending on the amount of players a nation has, a king gets a different title a
 * Emperor (40-59 players in nation) & 80 nation bonus
 * God Emperor (60-99 players in nation) & 125 nation bonus
 * Mighty (100-249 players in town) & 150 nation bonus
-* Forever Ruler (250-? players in town) & ? nation bonus
+* Forever Ruler (250-? players in town) & 200 nation bonus
