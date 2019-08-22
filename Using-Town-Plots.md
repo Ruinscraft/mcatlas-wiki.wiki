@@ -22,7 +22,7 @@ A inn plot is a type of plot which a mayor or town assistant can designate by ty
 ## Jail Plots
 A jail plot is a type of plot which a mayor or town assistant can designate by typing `/plot set jail`. 
 ### A player can become jailed on two instances:
-* They are sent to jail by the mayor.
+* They are sent to jail by the mayor via the command `/t toggle jail [number] [residentname]` where the number is the number of the jail and the residentname is the name of the resident who you want to jail.
 * An attacker who attacks a town which considers him an Enemy (Nation-relationship) dies in that Town. He is sent to the first available Jail plot of the defending town.
 ### A player can become unjailed on four instances:
 * They leave their town and become a nomad.
