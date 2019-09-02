@@ -64,3 +64,5 @@ Depending on the amount of players a town has, a mayor gets a different title an
 * Duke (40-49 players in town) & 254 town bonus
 * Lord (50-99 players in town) & 304 town bonus
 * Megaman (100+ players in town) & 404 town bonus
+
+Note: Towns start off with 16 claims and these starting claims are not counted towards the town or nation bonus.
