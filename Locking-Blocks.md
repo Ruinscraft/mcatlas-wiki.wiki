@@ -1,6 +1,8 @@
 ## About Locking Blocks
 Block-locking allows members to lock blocks such as chests, furnaces, doors, and trapdoors. A block can be locked by right-clicking (do not shift click) on the block that you want locked with a sign in your hand. If right-clicking doesn't work, you can't lock it.
 
+**Block locking will only work in claimed land!**
+
 ## Adding Players
 Now that you have locked the block, you are the only one who can use it. To allow others to interact with the block, right click the sign on the block you would like to share. This should give you a message saying "Sign Selected". From this point, type the command /lock (line on sign) (player name) [Example: /lock 3 dukesmart]. This will now allow the added player to access the protected block.
 
