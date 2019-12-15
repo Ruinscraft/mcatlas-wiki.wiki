@@ -28,15 +28,3 @@ PLEASE NOTE: Only nation kings can add/remove players from ranks
 * `towny.nation.spawn.ally` - Allows the player to teleport to towns in a allied nation.
 * `towny.town.spawn.nation` - Allows the player to teleport to other towns in the nation
 * `towny.chat.nation` - Allows the player to talk in nation chat.
-
-## Nation Leader Titles & Nation Titles
-Depending on the amount of players a nation has, a king gets a different title and the nation gets a nation bonus (increase in town claims) & title, the nation leader's title, nation bonus and nation title go as follows:
-
-* **Leader** (1-9 player in nation) & **10** nation bonus & **Land of (nation_name)** nation title.
-* **Count** (10-19 players in nation) & **20** nation bonus & **Federation of (nation_name)** nation title.
-* **Duke** (20-29 players in nation) & **40** nation bonus & **Dominion of (nation_name)** nation title.
-* **King** (30-39 players in nation) & **60** nation bonus & **Kingdom of (nation_name)** nation title.
-* **Emperor** (40-59 players in nation) & **80** nation bonus & **The (nation_name) Empire** nation title.
-* **God Emperor** (60-99 players in nation) & **125** nation bonus & **The (nation_name) Realm** nation title.
-* **Mighty** (100-249 players in town) & **150** nation bonus & **Imperium of (nation_name)** nation title.
-* **Forever Ruler** (250-? players in town) & **200** nation bonus & **The Eternal (nation_name)** nation title.
