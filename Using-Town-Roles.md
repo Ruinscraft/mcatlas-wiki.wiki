@@ -52,17 +52,3 @@ The VIP town role has the following permissions:
 * `towny.town.spawn.town` - This allows the player to go to their town spawn.
 * `towny.town.spawn.ally` - This allows the player to go to the town spawn of the nation's allies & other towns in the nation.
 * `towny.chat.town` - This allows the player to talk in town chat.
-
-## Mayor Titles
-Depending on the amount of players a town has, a mayor gets a different title and a town gets a claim bonus, these titles go as follows:
-* **Hermit** (1 player in town) & **0** town bonus & **Settlement** town title.
-* **Chief** (2-4 players in town) & **16** town bonus & **Hamlet** town title.
-* **Baron Von** (5-9 players in town) & **64** town bonus & **Village** town title.
-* **Viscount** (10-19 players in town) & **124** town bonus & **Town** town title.
-* **Count Von** (20-29 players in town) & **164** town bonus & **Large Town** town title.
-* **Earl** (30-39 players in town) & **204** town bonus & **City** town title.
-* **Duke** (40-49 players in town) & **254** town bonus & **Large City** town title.
-* **Lord** (50-99 players in town) & **304** town bonus & **Metropolis** town title.
-* **Megaman** (100+ players in town) & **404** town bonus & **Holycrapolis** town title.
-
-Note: Towns start off with 16 claims and these starting claims are not counted towards the town or nation bonus.
