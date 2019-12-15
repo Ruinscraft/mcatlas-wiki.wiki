@@ -1,5 +1,7 @@
-# Overview
-In Towny, every mayor, town, king and nation has a title. The town and nation title cannot be changed however the mayor and king title can be changed. The mayor title can be changed with the following command: `placeholder`. The king title can be changed with the following command: `placeholder.`
+# Prefixes/Title
+In Towny, every mayor, town, king and nation has a title. The town and nation title cannot be changed however in your nation or town you are able to grant any resident a title. You can change a town's resident title with the following command: `/town set title {playername} {your_title}`. You can change a nation's resident title with the following command: `/nation set title {playername} {your_title}.`
+# Suffixes/Surname
+You can also set a surname for nation and town residents. You can change a town's resident surname with the following command: `/town set surname {playername} {your_title}`. You can change a nation's resident surname with the following command: `/nation set surname {playername} {your_title}.`
 
 Below are the predetermined titles:
 ## Mayor & Town Titles
