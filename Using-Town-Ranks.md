@@ -1,5 +1,5 @@
-# Town Roles Overview
-Throughout your town, you are allowed to add or remove players to town roles. To add or remove players to roles, use the command `/t rank add/remove (playername)`. There are a total of three town roles excluding the mayor: Assistant, Helper and VIP.
+# Town Ranks Overview
+Throughout your town, you are allowed to add or remove players to town ranks. To add or remove players to ranks, use the command `/t rank add/remove (playername)`. There are a total of three town roles excluding the mayor: Assistant, Helper and VIP.
 
 To change the mayor, use the command `/t set mayor (playername)`(you can not get mayor back unless given by new mayor).
 
