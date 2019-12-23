@@ -1,5 +1,5 @@
 # Nation Roles Overview
-Throughout your nation, you are allowed to add or remove players to town roles. To add or remove players to roles, use the command /n rank add/remove (playername). There are a total of two nation roles excluding the king: Assistant and Helper.
+Throughout your nation, you are allowed to add or remove players to town ranks. To add or remove players to ranks, use the command /n rank add/remove (playername). There are a total of two nation ranks excluding the king: Assistant and Helper.
 
 To change the king, use the command `/n set king (playername)`(you can not get king back unless given by new king).
 
