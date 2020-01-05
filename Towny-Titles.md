@@ -12,7 +12,7 @@ Depending on the amount of players a town has, a mayor gets a different title an
 * **Viscount** (10-19 players in town) & **164** town bonus & **Town** town title.
 * **Count Von** (20-29 players in town) & **234** town bonus & **Large Town** town title.
 * **Earl** (30-39 players in town) & **304** town bonus & **City** town title.
-* **Duke** (40-49 players in town) & **---** town bonus & **Large City** town title.
+* **Duke** (40-49 players in town) & **404** town bonus & **Large City** town title.
 * **Lord** (50-99 players in town) & **484** town bonus & **Metropolis** town title.
 * **Megaman** (100+ players in town) & **584** town bonus & **Holycrapolis** town title.
 
