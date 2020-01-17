@@ -27,5 +27,5 @@ Depending on the amount of players a nation has, a king gets a different predete
 * **King** (30-39 players in nation) & **60** nation bonus & **Kingdom of (nation_name)** nation title.
 * **Emperor** (40-59 players in nation) & **80** nation bonus & **The (nation_name) Empire** nation title.
 * **God Emperor** (60-99 players in nation) & **125** nation bonus & **The (nation_name) Realm** nation title.
-* **Mighty** (100-249 players in town) & **150** nation bonus & **Imperium of (nation_name)** nation title.
-* **Forever Ruler** (250-? players in town) & **200** nation bonus & **The Eternal (nation_name)** nation title.
+* **Mighty** (100-249 players in nation) & **150** nation bonus & **Imperium of (nation_name)** nation title.
+* **Forever Ruler** (250-? players in nation) & **200** nation bonus & **The Eternal (nation_name)** nation title.
