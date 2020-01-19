@@ -8,9 +8,9 @@ There are several commands related to the dynamic map:
 
 Dynmap explained:
 
-**Blue border:** Part of a nation
-**Green border:** Not part of a nation
-**Red border:** Closed to the public (by teleport)
-**Red interior:** PvP is enabled
-**Blue interior:** No PvP
+**Blue border:** Part of a nation.
+**Green border:** Not part of a nation.
+**Red border:** Closed to the public (by teleport).
+**Red interior:** PvP is enabled.
+**Blue interior:** No PvP.
 **Crown:** Capital town.
