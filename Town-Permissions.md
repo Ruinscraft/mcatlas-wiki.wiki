@@ -16,6 +16,8 @@ Enabling itemuse, allows players to open and closed things such as doors, trapdo
 ## What are the different classes of players.
 Residents are players who are currently with in your town.
 
+Nation are players who are currently in your nation.
+
 Allies are people who you have trusted to join forces and ally with.
 
 Outsiders are people who are not residents, neither allies, but random players.
