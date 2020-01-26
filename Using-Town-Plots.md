@@ -17,7 +17,7 @@ A embassy plot is a type of plot which a mayor or town assistant can designate b
 A wilds plots is a type of plot which a mayor or town assistant can designate by typing `/plot set wilds`. A wilds plot allows residents to destroy the blocks found on the wild ignore ID list. This includes ores, trees, flowers, mushrooms and other harvestable blocks by default. It does not include stone, dirt, grass and other terrain blocks. You can set allies or outsiders perms if you want them to be able to use the wilds plot.
 
 ## Inn Plots
-A inn plot is a type of plot which a mayor or town assistant can designate by typing `/plot set inn`. A inn plot allows a player to set their `/res spawn` and make them able to spawn there upon death.
+A inn plot is a type of plot which a mayor or town assistant can designate by typing `/plot set inn`. A inn plot allows a player to set their `/res spawn` and make them able to spawn there upon death. Switch perms are automatically enabled in this plot.
 
 ## Jail Plots
 A jail plot is a type of plot which a mayor or town assistant can designate by typing `/plot set jail`. 
@@ -36,4 +36,4 @@ A jail plot is a type of plot which a mayor or town assistant can designate by t
 * Jailed players do not give monetary payouts when they are killed.
 
 ## Farm Plots
-A farm plot is a type of plot which a mayor or town assistant can designate by typing `/plot set farm`. A farm plot is similar to a wilds plot but it is generally used in public farms where the players can only destroy the crops or kill the pre-defined animals.
+A farm plot is a type of plot which a mayor or town assistant can designate by typing `/plot set farm`. A farm plot is similar to a wilds plot but it is generally used in public farms where the players can only destroy the crops or kill the pre-defined animals. Build & destroy perms are automatically enabled in this plot.
