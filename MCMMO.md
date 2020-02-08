@@ -11,7 +11,7 @@ MCMMO is a plugin used on MCAtlas that gives each main aspect of minecraft certa
 * Unarmed - Unarmed is a skill which you can level up by hitting mobs or players with your fists. More info about Unarmed can be found by typing `/unarmed` in game.
 ### Gathering Skills
 * Excavation - Excavation is a skill which you can level up by using your shovel to dig compatible blocks. More info about Excavation can be found by typing `/excavation` in game.
-* Fishing - Fishing is a skill which you can level up by fishing. More info about Fishing can be found by typing `/fishing` in game.
+* Fishing - Fishing is a skill which you can level up by fishing. More info about Fishing can be found by typing `/fishing` in game. Information on fishing drops can be found [here.](https://github.com/Ruinscraft/mcatlas-wiki/wiki/MCMMO-Fishing)
 * Herbalism - Herbalism is a skill which you can level up by collecting plants & herbs. More info about Herbalism can be found by typing `/herbalism` in game.
 * Mining - Mining is a skill which you can level up by breaking compatible blocks with your pickaxe. More info about Mining can be found by typing `/mining` in game.
 * Woodcutting - Woodcutting is a skill which you can level up by chopping down trees with your axe. More info about Woodcutting can be found by typing `/woodcutting` in game.
