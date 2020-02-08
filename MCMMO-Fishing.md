@@ -1,3 +1,5 @@
+# Fishing Overview
+Fishing is briefly described more [here.](https://github.com/Ruinscraft/mcatlas-wiki/wiki/MCMMO/)  
 # Fishing Tiers
 * Tier 1: Level 0-124
 * Tier 2: Level 125-254
