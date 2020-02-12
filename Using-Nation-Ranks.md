@@ -9,22 +9,22 @@ PLEASE NOTE: Only nation kings can add/remove players from ranks
 
 ## Rank Permissions
 ### King:
-*  `towny.command.nation.*` - Allows the king to do all commands related to the nation.
+* Has all nation related permissions.
+
+### CoKing:
+* Has all nation related permissions.
 
 ### Assistant:
-* `towny.command.nation.rank.helper` - Allows the player to give the nation helper rank to other players.
-* `towny.command.nation.invite.add` - Allows the player to invite towns to the nation.
-* `towny.command.nation.ally.*` - Allows the player to declare allies for the nation.
-* `towny.command.nation enemy` - Allows the player to declare enemies for the nation.
-* `towny.command.nation.withdraw` - Allows the player to withdraw gold from the nation bank.
+* Can grant a player the nation helper role.
+* Can declare nation allies and enemies.
+* Can withdraw gold from nation bank.
+* + Helper permissions.
 
 ### Helper:
-* `towny.command.nation.add` - Allows the player to invite new towns to the nation
+* Can invite towns to the nation.
 
 ### Default:
-* `towny.command.nation.online` - Allows the player to do /n online and see who is online in their nation.
-* `towny.command.nation.deposit` - Allows the player to deposit gold into the nation bank.
-* `towny.nation.spawn.nation` - Allows the player to teleport to their nation spawn.
-* `towny.nation.spawn.ally` - Allows the player to teleport to towns in a allied nation.
-* `towny.town.spawn.nation` - Allows the player to teleport to other towns in the nation
-* `towny.chat.nation` - Allows the player to talk in nation chat.
+* Can do /n online in their nation.
+* Can deposit gold into their nation bank.
+* Can teleport to their nation spawn, that of allies and other towns in the nation.
+* Can talk in nation chat.
