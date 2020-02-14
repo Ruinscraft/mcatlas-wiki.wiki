@@ -1,7 +1,7 @@
 # Town Ranks Overview
 In your town, you can promote players to town ranks. To add or remove players to ranks, use the command `/t rank add/remove (playername) (rank)`. There are a total of four town roles excluding the mayor: CoMayor, Assistant, Landlord, and Trusted.
 
-To change the mayor, use the command `/t set mayor (playername)`(you can not get mayor back unless given by new mayor).
+To change the mayor, use the command `/t set mayor (playername)` (you can not get mayor back unless given by the new mayor or if you have CoMayor).
 
 ## Rank Permissions
 ### Mayor:
