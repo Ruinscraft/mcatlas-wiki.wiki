@@ -30,7 +30,7 @@ To change the city's capital, use the command `/n set capital (townname)` -- thi
 
 ### Trusted:
 * Can invite a town to the nation.
-* \+ Default abilities
+* \+ Default abilities.
 
 ### Default:
 * Can do /n online in their nation.
