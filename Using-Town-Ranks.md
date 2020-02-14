@@ -15,14 +15,14 @@ The Assistant Town role has the following abilities:
 * Can withdraw from Town bank.
 * Can promote players to Landlord/Trusted.
 * Can do any /town toggle command.
-* + Landlord and Trusted abilities.
+* \+ Landlord and Trusted abilities.
 
 ### Landlord
 The Landlord town role has the following abilities:
 * Can place/use any plot in the Town.
 * Can do any /plot command.
 * Can claim land.
-* + VIP abilities.
+* \+ VIP abilities.
 
 ### Trusted
 The Trusted town role has the following abilities:
@@ -30,7 +30,7 @@ The Trusted town role has the following abilities:
 * Can invite players.
 * Can outlaw players.
 * Tax exempt.
-* + Default abilities.
+* \+ Default abilities.
 
 ### Default:
 * Can do all /resident related commands.
