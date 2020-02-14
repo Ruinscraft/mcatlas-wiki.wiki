@@ -19,18 +19,18 @@ To change the city's capital, use the command `/n set capital (townname)` -- thi
 * Can set the tag that shows in chat, for example, [USA].
 * Can set the Nation board text (shown to Nation residents when they log in).
 * Can set the Nation spawn, and the cost to teleport to said spawn.
-* + Lord abilities.
+* \+ Lord abilities.
 
 ### Lord:
 * Can use /nation toggle.
 * Can broadcast messages with /nation say.
 * Can ally/enemy any nation.
 * Can handle all invitation commands.
-* + Trusted abilities.
+* \+ Trusted abilities.
 
 ### Trusted:
 * Can invite a town to the nation.
-* + Default abilities
+* \+ Default abilities
 
 ### Default:
 * Can do /n online in their nation.
