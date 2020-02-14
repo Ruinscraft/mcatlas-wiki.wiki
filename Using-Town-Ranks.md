@@ -1,36 +1,36 @@
 # Town Ranks Overview
-Throughout your town, you are allowed to add or remove players to town ranks. To add or remove players to ranks, use the command `/t rank add/remove (playername)`. There are a total of three town roles excluding the mayor: Assistant, Helper and VIP.
+In your town, you can promote players to town ranks. To add or remove players to ranks, use the command `/t rank add/remove (playername) (rank)`. There are a total of four town roles excluding the mayor: CoMayor, Assistant, Landlord, and Trusted.
 
 To change the mayor, use the command `/t set mayor (playername)`(you can not get mayor back unless given by new mayor).
 
 ## Rank Permissions
 ### Mayor:
-* Has all non /townyadmin town related perms.
+* Has all Town related abilities.
 
 ### CoMayor:
-* Has the same permissions as the mayor.
+* Has the same abilities as the mayor.
 
 ### Assistant: 
-The Assistant town role has the following permissions:
-* Can withdraw from town bank.
-* Can promote players to VIPs/Helpers.
+The Assistant Town role has the following abilities:
+* Can withdraw from Town bank.
+* Can promote players to Landlord/Trusted.
 * Can do any /town toggle command.
-* + Helper and VIP permissions.
+* + Landlord and Trusted abilities.
 
-### Helper
-The Helper town role has the following permissions:
-* Can place/use any plot in the town.
+### Landlord
+The Landlord town role has the following abilities:
+* Can place/use any plot in the Town.
 * Can do any /plot command.
 * Can claim land.
-* + VIP permissions.
+* + VIP abilities.
 
-### VIP 
-The VIP town role has the following permissions:
-* Can place/use in any plot that is not owned by someone.
+### Trusted
+The Trusted town role has the following abilities:
+* Can place/use in any plot in the Town that is not owned by someone.
 * Can invite players.
 * Can outlaw players.
 * Tax exempt.
-* + Default permissions.
+* + Default abilities.
 
 ### Default:
 * Can do all /resident related commands.
