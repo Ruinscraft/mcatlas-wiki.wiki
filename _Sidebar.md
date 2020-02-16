@@ -9,7 +9,7 @@
 
   [Player Combat](Player-Combat)
 
-  [MCMMO](MCMMO) and [MCMMO Fishing](MCMMO-Fishing)
+  [McMMO](MCMMO)
 
 ### Town Help
 
