@@ -89,7 +89,7 @@
 
 `/n set king {resident}` - King command to change the king of the nation.
 
-`/n set captial {town}` - Sets the capitol and king of the nation.
+`/n set capital {town}` - Sets the capitol and king of the nation.
 
 `/n set taxes {$}` - Sets nationtax applied to the towns within the nation.
 
