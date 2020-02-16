@@ -11,6 +11,8 @@
 
   [McMMO](MCMMO)
 
+  [Sponsor](Sponsor)
+
 ### Town Help
 
   [Creating a Town](Creating-a-Town)
@@ -51,6 +53,14 @@
 
   [Appealing a Ban or Mute](Appealing-a-Ban-or-Mute)
 
-  [Sponsor](Sponsor)
-
   [FAQ](FAQ)
+
+  [Software](Software)
+
+### External Links
+
+  [MCAtlas Website](https://mcatlas.net)
+
+  [Ruinscraft Forums](https://ruinscraft.com/forums)
+
+  [Discord](https://mcatlas.net/discord)
