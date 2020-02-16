@@ -10,7 +10,7 @@ To change the city's capital, use the command `/n set capital (townname)` -- thi
 * Has all nation related abilities.
 
 ### CoKing:
-* Has all nation related abilities.
+* Has all nation related abilities, besides being able to merge the nation
 
 ### Assistant:
 * Can withdraw gold from the bank.
