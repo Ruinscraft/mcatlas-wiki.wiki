@@ -14,6 +14,7 @@ To change the mayor, use the command `/t set mayor (playername)` (you can not ge
 * Can withdraw from Town bank.
 * Can promote players to Landlord/Trusted.
 * Can do any /town toggle command.
+* Can access any private chest (besides ones in a plot owned by the Mayor)
 * \+ Landlord and Trusted abilities.
 
 ### Landlord:
