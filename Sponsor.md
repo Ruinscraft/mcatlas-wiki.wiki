@@ -1,1 +1,1 @@
-Sponsor is a vip rank which you can buy from the [Ruinscraft Store](https://store.ruinscraft.com/category/1474422). 
+Sponsor is a rank which can be purchased from the [Ruinscraft Store](https://store.ruinscraft.com/category/1474422). The rank comes with many great perks which are listed in the Store.
