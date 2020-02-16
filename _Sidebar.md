@@ -51,4 +51,6 @@
 
   [Appealing a Ban or Mute](Appealing-a-Ban-or-Mute)
 
+  [Sponsor](Sponsor)
+
   [FAQ](FAQ)
