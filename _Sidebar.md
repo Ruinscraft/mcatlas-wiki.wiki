@@ -1,4 +1,5 @@
 # MCAtlas
+### [History](https://github.com/Ruinscraft/mcatlas-history/wiki)
 ### [General Info](Home)
 
   [How to Get Gold](How-to-Get-Gold)
