@@ -4,7 +4,7 @@
 Connect to MCAtlas with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
 
 ## After Joining
-When you first log on to MCAtlas, you're spawned randomly on a map of the Earth. You can locate where on Earth you are by visiting https://mcatlas.net/map
+When you first log on to MCAtlas, you're spawned randomly on a map of the Earth. You can locate where on Earth you are by visiting https://mcatlas.net/map, or you can type `/whereami` to see where you'd be in real life.
 
 MCAtlas features Towns and Nations using the popular plugin, Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
