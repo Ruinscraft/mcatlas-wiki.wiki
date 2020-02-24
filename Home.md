@@ -8,6 +8,8 @@ When you first log on to MCAtlas, you're spawned randomly on a map of the Earth.
 
 MCAtlas features Towns and Nations using the popular plugin, Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
+You can teleport around to public towns with `/t spawn <town name>`.
+
 Make sure to familiarize yourself with the rules! https://mcatlas.net/rules
 
 ## Economy
