@@ -67,5 +67,3 @@
   [Discord](https://mcatlas.net/discord)
 
   [Ruinscraft Subreddit](https://www.reddit.com/r/ruinscraft)
-
-  [Staff Members](https://ruinscraft.com/wiki/staff-members)
