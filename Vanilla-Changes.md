@@ -1,0 +1,18 @@
+# Overview
+Changes to vanilla minecraft done by the administrative team of MCAtlas will be posted here.
+
+# Loot Tables
+* Beetroots are dropped by Zombies from time to time.
+* Slime balls are also dropped by Zombies.
+* Killing a turtle rarely drops a heart of the sea.
+* Spiders can drop cobwebs when killed.
+* Prismarine shards and crystals drop from gravel underwate.r
+* Endermen drop phantom membrane.
+* Ink sacs drop more frequently from squids.
+* Ghast tears drop more frequently from ghasts.
+* Pigmen drop blaze rods.
+* Breeding pigs allows them to rarely spawn with a saddle on them.
+
+# Miscellaneous
+* If you find yourself dying a lot. Your death messages won't display as often.
+* Mob spawns are lowered in comparison to the vanilla mob spawns as to reduce server side lag.
