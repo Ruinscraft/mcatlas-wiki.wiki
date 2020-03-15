@@ -12,6 +12,8 @@
 
   [McMMO](MCMMO)
 
+  [Vanilla Changes](Vanilla Changes)
+
   [Sponsor](Sponsor)
 
 ### Town Help
