@@ -12,7 +12,7 @@
 
   [McMMO](MCMMO)
 
-  [Vanilla Changes](Vanilla Changes)
+  [Vanilla Changes](Vanilla-Changes)
 
   [Sponsor](Sponsor)
 
