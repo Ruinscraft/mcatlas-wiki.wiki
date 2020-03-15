@@ -19,6 +19,6 @@ MCMMO is a plugin used on MCAtlas that gives each main aspect of minecraft certa
 * Alchemy - Alchemy is a skill which you can level up by brewing potions. More info about Alchemy can be found by typing `/alchemy` in game.
 * Repair - Repair is a skill which you can level up by repairing your items. More info about Repair can be found by typing `/repair` in game.
 * Taming - Taming is a skill which you can level up by taming animals. More info about Taming can be found by typing `/taming` in game.
-## Child Skills
+### Child Skills
 * Salvage - Salvage is a skill which you can level up by repairing & fishing. More info about Salvage can be found by typing `/salvage` in game.
 * Smelting - Smelting is a skill which you can level up by mining & repairing. More info about Smelting can be found by typing `/smelting` in game.
