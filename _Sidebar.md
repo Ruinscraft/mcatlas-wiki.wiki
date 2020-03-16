@@ -16,8 +16,6 @@
 
   [Sponsor](Sponsor)
 
-  [Accepted Prices of Items](Accepted-Prices-of-Items)
-
 ### Town Help
 
   [Creating a Town](Creating-a-Town)
