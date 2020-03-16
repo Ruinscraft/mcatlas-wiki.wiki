@@ -1,1 +1,0 @@
-Indonesia, or officially the People's Republic of Indonesia, is a communist dictatorship run by the Communist Party of Indonesia and its General Secretary, HegelianGuy. It is a major power and country in Asia and has notable cities such as Pontianak (Capital), Jakarta and Sorong. 
