@@ -26,7 +26,7 @@ To change the mayor, use the command `/t set mayor (playername)` (you can not ge
 ### Trusted:
 * Can place/use in any plot in the Town that is not owned by someone.
 * Can invite players.
-* Can outlaw players.
+* Can players.
 * Tax exempt.
 * \+ Default abilities.
 
