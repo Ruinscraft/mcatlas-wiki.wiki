@@ -16,6 +16,8 @@
 
   [Sponsor](Sponsor)
 
+  [Voting](Voting)
+
 ### Town Help
 
   [Creating a Town](Creating-a-Town)
