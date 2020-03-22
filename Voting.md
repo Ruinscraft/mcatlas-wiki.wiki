@@ -1,7 +1,7 @@
-# Voting 
+## Voting 
 You can vote [here](https://mcatlas.net/vote) daily and get a total of 45 gold daily. If you are a sponsor you can also get a maximum of three custom heads daily. 
 
-# Troubleshooting
+## Troubleshooting
 If the voting websites do not work on the MCAtlas website, it is recommended to go on the webpage of the respective vote sites that do not appear to work and reset cookies.
 * [Vote Site 1](https://minecraftservers.org/server/555821)
 * [Vote Site 2](https://www.planetminecraft.com/server/mcatlas-4283882/)
