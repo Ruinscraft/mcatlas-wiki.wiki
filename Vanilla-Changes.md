@@ -1,11 +1,11 @@
 # Overview
-Changes to vanilla minecraft done by the administrative team of MCAtlas will be posted here.
+Changes to vanilla Minecraft functions in MCAtlas are posted here.
 ## Loot Tables
 * Beetroots are dropped by Zombies from time to time.
 * Slime balls are also dropped by Zombies.
 * Killing a turtle rarely drops a heart of the sea.
 * Spiders can drop cobwebs when killed.
-* Prismarine shards and crystals drop from gravel underwate.r
+* Prismarine shards and crystals drop from gravel underwater.
 * Endermen drop phantom membrane.
 * Ink sacs drop more frequently from squids.
 * Ghast tears drop more frequently from ghasts.
