@@ -1,16 +1,18 @@
-# Nation Roles Overview
-In your nation, you can promote players to town ranks. To add or remove players to ranks, use the command `/n rank add/remove (playername) (rank)`. There are a total of four nation ranks excluding the king: CoKing, Assistant, Lord, and Trusted.
+# Nation Ranks Overview
+In your Nation, you can promote players to different ranks. To add or remove players to ranks, use the command `/n rank add/remove (playername) (rank)`. There are a total of four Nation ranks excluding the king: CoKing, Assistant, Lord, and Trusted.
 
 To change the King, use the command `/n set king (playername)` (you can not get king back unless given by the new King or if you have CoKing).
 
-To change the city's capital, use the command `/n set capital (townname)` -- this will make the mayor of the new capital king.
+To change the Nation's capital, use the command `/n set capital (townname)` -- this will make the mayor of the new capital king.
+
+**Be cautious who you grant ranks to!** A mistrusted individual with a certain rank could wreak havoc on your Nation. Be warned!
 
 ## Rank Permissions
 ### King:
 * Has all nation related abilities.
 
 ### CoKing:
-* Has all nation related abilities, besides being able to merge the nation
+* Has all nation related abilities, besides being able to merge the nation. This means they have essentially the same abilities as Mayor.
 
 ### Assistant:
 * Can withdraw gold from the bank.
