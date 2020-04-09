@@ -1,0 +1,1 @@
+HomieBigSmoke (formerly known as the infamous RiskyT) has been playing on McAtlas since around 2019 in November. Currently, RiskyT still lives in Southfield to this day regardless being the last person in it.
