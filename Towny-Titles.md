@@ -14,7 +14,7 @@ Depending on the amount of players a town has, a mayor gets a different title an
 * **Earl** (30-39 players in town) & **380** town claim limit & **City** town title.
 * **Duke** (40-49 players in town) & **480** town claim limit & **Large City** town title.
 * **Lord** (50-99 players in town) & **560** town claim limit & **Metropolis** town title.
-* **Megaman** (100+ players in town) & **660** town claim limit** town claim limit & **Holycrapolis** town title.
+* **Megaman** (100+ players in town) & **660** town claim limit & **Holycrapolis** town title.
 
 Note: Towns start off with 16 claims and these starting claims are not counted towards the town or nation bonus.
 
