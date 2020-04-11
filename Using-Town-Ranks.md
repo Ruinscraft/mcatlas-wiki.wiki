@@ -23,7 +23,7 @@ To change the mayor, use the command `/t set mayor (playername)` (you can not ge
 * Can place/use any plot in the Town.
 * Can do any /plot command.
 * Can claim land.
-* \+ VIP abilities.
+* \+ Trusted abilities.
 
 ### Trusted:
 * Can place/use in any plot in the Town that is not owned by someone.
