@@ -1,4 +1,4 @@
-# Getting started on MCAtlas
+## Getting started on MCAtlas
 
 ## Joining
 Connect to MCAtlas with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
