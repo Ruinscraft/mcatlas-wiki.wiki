@@ -11,6 +11,7 @@ Changes to vanilla Minecraft functions in MCAtlas are posted here.
 * Ghast tears drop more frequently from ghasts.
 * Pigmen drop blaze rods.
 * Breeding pigs allows them to rarely spawn with a saddle on them.
+* Shearing a sheep will sometimes grant you string
 ## Miscellaneous
 * If you find yourself dying a lot. Your death messages won't display as often.
 * Mob spawns are lowered in comparison to the vanilla mob spawns as to reduce server side lag.
