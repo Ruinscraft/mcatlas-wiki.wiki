@@ -16,3 +16,4 @@ Changes to vanilla Minecraft functions in MCAtlas are posted here.
 * If you find yourself dying a lot. Your death messages won't display as often.
 * Mob spawns are lowered in comparison to the vanilla mob spawns as to reduce server side lag.
 * For the moment donkeys, mules, and llamas are disabled due to a recent dupe exploit.
+* Beds do not explode when placing them in the nether.
