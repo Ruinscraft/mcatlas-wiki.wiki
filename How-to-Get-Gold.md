@@ -7,4 +7,4 @@ There are three ways to obtain gold which includes:
 * [Voting](https://mcatlas.net/vote) for 15 gold ingots per vote (45 gold in total). 
 * Selling and trading with other players - It's important to note that scamming is allowed!
 
-Here on MCAtlas, mining is a little different than usual where you can find ores more frequently if they are in a known ore deposit in real life (e.g. diamond mining in South Africa, or gold mining in Nevada). Therefore, finding a map of ore deposits around the world can be helpful as the ores on MCAtlas are generated based on real-life ore mines/areas.
+Here on MCAtlas, mining is a little different than usual in which you can find ores more frequently if they are in a known ore deposit in real life (e.g. diamond mining in South Africa, or gold mining in Nevada). Therefore, finding a map of ore deposits around the world can be helpful as the ores on MCAtlas are generated based on real-life ore mines/areas.
