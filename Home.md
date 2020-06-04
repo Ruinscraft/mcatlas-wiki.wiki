@@ -23,13 +23,14 @@ In order to join an existing Town, you must ask around in the community. A Town 
 ## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
 
-Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation. To create a town, use the command `/t new <townname>`. It will deduct the 100 gold ingots from your inventory automatically.
+Creating a town costs 100 gold ingots which you must have in your inventory at the time of creation. To create a town, use the command `/t new <townname>`. It will deduct the 100 gold ingots from your inventory automatically as a result of creating your town.
 
-Make sure to have some extra gold, because it costs 2 gold a day to upkeep your town! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep.
+
+_Make sure to have some extra gold, because it costs 2 gold a day to upkeep your town! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep._
 
 ## Creating a Nation
 You've decided you want to create your own Nation. Great! It will cost you, however.
 
 Creating a nation costs 1000 gold ingots which you must have in your inventory at the time of creation. To create a nation, you must already be a mayor for an existing town; also, to use the command `/n new <nationname>`. It will deduct the 1000 gold ingots from your inventory automatically.
 
-Make sure to have some extra gold, because it costs 25 gold a day to upkeep your nation! Use `/n deposit <amount>` to deposit your gold into the nation bank to pay for upkeep.
+_Make sure to have some extra gold, because it costs 25 gold a day to upkeep your nation! Use `/n deposit <amount>` to deposit your gold into the nation bank to pay for upkeep._
