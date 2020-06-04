@@ -71,6 +71,7 @@
 
 `/plot toggle mobs` - Turn on/off hostile mobspawning in the plot in which you stand.
 
+***
 
 ## Nation Commands
 `/n new {nationname}` - Creates a nation.
@@ -95,6 +96,8 @@
 
 `/n set name {name}` - Sets the nation's name.
 
+***
+
 ## Friend Commands
 `/resident friend` - View the list of all the friend commands in-game
 
@@ -105,6 +108,8 @@
 `/resident friend list` - View a list of your friends.
 
 `/resident friend clear` - Remove everyone that you currently have friended.  
+
+***
 
 ## Chat Commands
 `/tc` - Put in front of text to speak with members of your town only, or without text afterward to enter the channel.
