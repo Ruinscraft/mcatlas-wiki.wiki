@@ -1,4 +1,4 @@
-## Dynmap Commands:
+## Dynmap Commands
 
 MCAtlas has a dynmap (dynamic map) which you can find [here](https://mcatlas.net/map/).
 
@@ -8,7 +8,7 @@ MCAtlas has a dynmap (dynamic map) which you can find [here](https://mcatlas.net
  
 `/dynmap show` - This makes you visible on the dynamic map.
 
-## Dynmap Borders:
+## Dynmap Borders
 
 * **Blue border:** Part of a nation.
 * **Green border:** Not part of a nation.
@@ -17,7 +17,9 @@ MCAtlas has a dynmap (dynamic map) which you can find [here](https://mcatlas.net
 * **Blue interior:** No PvP.
 * **Crown:** Capital town.
 
-## Dynmap Layers:
+_You can click on a town to get more information on it!_
+
+## Dynmap Layers
 
 ![button](https://i.imgur.com/cRJSHfs.png)
 
