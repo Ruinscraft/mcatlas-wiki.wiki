@@ -10,7 +10,7 @@ MCAtlas features Towns and Nations using the popular plugin, Towny. You're encou
 
 You can teleport around to public towns with `/t spawn <town name>`.
 
-Make sure to familiarize yourself with the rules! https://mcatlas.net/rules
+Make sure to familiarize yourself with the [rules](https://mcatlas.net/rules)!
 
 ## Economy
 MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Locking-Blocks)).
