@@ -7,6 +7,10 @@ War and the end are currently in the works and will be done eventually. There's 
 
 The shop is currently going through some changes and will be up as soon as we finish. However, there's no time estimate as to when it should be done just know it's in the works.
 
+**A resident left my town and left locked chests in the town, how could I remove these?**
+
+You can remove locked chests and other locked blocks by using the command `/plot clear`. It's important to note that running this command will remove signs in the chunk you're currently in.
+
 ***
 
 ### I have a question I believe should be on here but isn't, what do I do?
