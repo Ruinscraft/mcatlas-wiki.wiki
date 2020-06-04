@@ -95,12 +95,22 @@
 
 `/n set name {name}` - Sets the nation's name.
 
+## Friend Commands
+`/resident friend` - View the list of all the friend commands in-game
+
+`/resident friend add (username)` - Add a player to your friend's list that is visible when you do `/resident (username)`.
+
+`/resident friend remove (username)` - Remove a player from your friend's list that is visible when you do `/resident (username)`.
+
+`/resident friend list` - View a list of your friends.
+
+`/resident friend clear` - Remove everyone that you currently have friended.  
 
 ## Chat Commands
-`/tc` - Put in front of text to speak with members of your town only, or without text afterwards to enter the channel.
+`/tc` - Put in front of text to speak with members of your town only, or without text afterward to enter the channel.
 
-`/nc` - Put in front of text to speak with members of your nation only, or without text afterwards to enter the channel.
+`/nc` - Put in front of text to speak with members of your nation only, or without text afterward to enter the channel.
 
-`/global` - Put in front of text to speak in globalchat, or without text afterwards to enter the channel.
+`/global` - Put in front of text to speak in global chat, or without text afterward to enter the channel.
 
 `/chat` - Allows you to disable chat channels, as of right now it can only disable private messages.
