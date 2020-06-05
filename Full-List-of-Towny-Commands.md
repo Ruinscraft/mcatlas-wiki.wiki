@@ -103,7 +103,7 @@
 
 `/resident friend add {username}` - Add a player to your friend's list.
 
-`/resident friend remove (username)` - Remove a player from your friend's list.
+`/resident friend remove {username}` - Remove a player from your friend's list.
 
 `/resident friend list` - View a list of your friends.
 
