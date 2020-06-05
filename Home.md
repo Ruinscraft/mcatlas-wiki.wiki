@@ -10,7 +10,9 @@ MCAtlas features Towns and Nations using the popular plugin, Towny. You're encou
 
 You can teleport around to public towns with `/t spawn <town name>`.
 
-Make sure to familiarize yourself with the [rules](https://mcatlas.net/rules)!
+_Make sure to familiarize yourself with the [rules](https://mcatlas.net/rules)!_
+
+***
 
 ## Economy
 MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Locking-Blocks)).
@@ -20,6 +22,8 @@ Say you want to just get started and not worry about running your own Town. Join
 
 In order to join an existing Town, you must ask around in the community. A Town mayor or assistant has to invite you to their town. Towns are always seeking new players because it allows the Town mayor to expand with more claims.
 
+***
+
 ## Creating a Town
 You've decided you want to create your own town. Great! It will cost you, however.
 
@@ -27,6 +31,8 @@ Creating a town costs 100 gold ingots which you must have in your inventory at t
 
 
 _Make sure to have some extra gold, because it costs 2 gold a day to upkeep your town! Use `/t deposit <amount>` to deposit your gold into the town bank to pay for upkeep._
+
+***
 
 ## Creating a Nation
 You've decided you want to create your own Nation. Great! It will cost you, however.
