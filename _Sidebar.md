@@ -43,3 +43,4 @@
 * [Ruinscraft Subreddit](https://www.reddit.com/r/ruinscraft)
 * [Ruinscraft Twitter](https://twitter.com/ruinscraft)
 * [Ruinscraft TikTok](https://vm.tiktok.com/KjWLC9/)
+* [Ruinscraft Facebook](https://www.facebook.com/RuinscraftMinecraftServer/)
