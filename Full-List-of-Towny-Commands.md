@@ -53,24 +53,6 @@
 
 `/t ?` - Shows the town help page
 
-`/plot claim` - Resident command to personally claims a plot that are for sale.
-
-`/plot {forsale/notforsale} {$}` - Set a plot for sale.
-
-`/plot set reset` - Sets a shop/embassy/arena/wilds plot back to a normal plot.
-
-`/plot set shop` - Sets a plot to a shop plot. - /plot set embassy - Sets a plot to an embassy plot.
-
-`/plot set arena` - Sets a plot to an arena plot. - /plot set wilds - Sets a plot to a wilds plot.
-
-`/plot toggle fire` - Turn on/off firespread in the plot in which you stand.
-
-`/plot toggle pvp` - Turn on/off pvp in the plot in which you stand.
-
-`/plot toggle explosion` - Turn on/off explosions in the plot in which you stand.
-
-`/plot toggle mobs` - Turn on/off hostile mobspawning in the plot in which you stand.
-
 ***
 
 ## Nation Commands
@@ -95,6 +77,27 @@
 `/n set taxes {$}` - Sets nationtax applied to the towns within the nation.
 
 `/n set name {name}` - Sets the nation's name.
+
+***
+
+## Plot Commands
+`/plot claim` - Resident command to personally claims a plot that are for sale.
+
+`/plot {forsale/notforsale} {$}` - Set a plot for sale.
+
+`/plot set reset` - Sets a shop/embassy/arena/wilds plot back to a normal plot.
+
+`/plot set shop` - Sets a plot to a shop plot. - /plot set embassy - Sets a plot to an embassy plot.
+
+`/plot set arena` - Sets a plot to an arena plot. - /plot set wilds - Sets a plot to a wilds plot.
+
+`/plot toggle fire` - Turn on/off firespread in the plot in which you stand.
+
+`/plot toggle pvp` - Turn on/off pvp in the plot in which you stand.
+
+`/plot toggle explosion` - Turn on/off explosions in the plot in which you stand.
+
+`/plot toggle mobs` - Turn on/off hostile mobspawning in the plot in which you stand. 
 
 ***
 
