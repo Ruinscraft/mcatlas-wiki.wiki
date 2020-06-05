@@ -101,9 +101,9 @@
 ## Friend Commands
 `/resident friend` - View the list of all the friend commands in-game
 
-`/resident friend add (username)` - Add a player to your friend's list that is visible when you do `/resident (username)`.
+`/resident friend add {username}` - Add a player to your friend's list that is visible when you do `/resident {username}`.
 
-`/resident friend remove (username)` - Remove a player from your friend's list that is visible when you do `/resident (username)`.
+`/resident friend remove (username)` - Remove a player from your friend's list that is visible when you do `/resident {username}`.
 
 `/resident friend list` - View a list of your friends.
 
