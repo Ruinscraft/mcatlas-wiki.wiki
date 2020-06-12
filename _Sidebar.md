@@ -45,3 +45,4 @@
 * [Ruinscraft Subreddit](https://www.reddit.com/r/ruinscraft)
 * [Ruinscraft TikTok](https://vm.tiktok.com/KjWLC9/)
 * [Ruinscraft Twitter](https://twitter.com/ruinscraft)
+* [Ruinscraft YouTube](https://www.youtube.com/ruinscraft)
