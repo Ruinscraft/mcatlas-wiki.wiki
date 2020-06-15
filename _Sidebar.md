@@ -1,16 +1,6 @@
 # MCAtlas
 ### [History](https://github.com/Ruinscraft/mcatlas-history/wiki)
 
-### Town Help
-* [Creating a Town](Creating-a-Town)
-* [Claiming Land](Claiming-Land)
-* [Inviting People to your Town](Inviting-People-to-Your-Town)
-* [Town Upkeep](Upkeep)
-* [Town Permissions](Town-Permissions)
-* [Using Town Plots](Using-Town-Plots)
-* [Using Town Ranks](Using-Town-Ranks)
-* [Titles & Claim Limits](Towny-Titles)
-
 ### Nation Help
 * [Creating a Nation](Creating-a-Nation)
 * [Nation Upkeep](Upkeep)
