@@ -1,3 +1,0 @@
-Sponsor is a rank that can be purchased from the [Ruinscraft Store](https://store.ruinscraft.com/category/1474422). The rank comes with many great perks that are listed in the Store.
-
-_It's important to note that as of right now sponsor isn't available for purchase in the store. The reason being is that the store as of right now is being worked on so please be patient as our team is working hard on it!_
