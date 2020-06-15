@@ -1,16 +1,6 @@
 # MCAtlas
 ### [History](https://github.com/Ruinscraft/mcatlas-history/wiki)
 
-### [General Info](Home)
-* [How to Get Gold](How-to-Get-Gold)
-* [Dynmap](Dynmap)
-* [Locking Blocks](Locking-Blocks)
-* [Player Combat](Player-Combat)
-* [McMMO](MCMMO)
-* [Vanilla Changes](Vanilla-Changes)
-* [Sponsor](Sponsor)
-* [Voting](Voting)
-
 ### Town Help
 * [Creating a Town](Creating-a-Town)
 * [Claiming Land](Claiming-Land)
