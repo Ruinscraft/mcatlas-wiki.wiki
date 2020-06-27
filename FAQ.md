@@ -1,7 +1,7 @@
 # Frequently asked Questions
 **When is war and the end going to be added?**
 
-War and the end are currently in the works and will be done eventually. There's no time estimate as to when it'll be done but we reassure you it's in the works and will be coming to the server.
+These are commonly requested features which could potentially be added at a later date. We can't 100% say that either of these features will ever be added to MCAtlas.
 
 **When will sponsor be available to buy in the shop?**
 
