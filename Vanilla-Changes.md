@@ -1,8 +1,6 @@
 # Overview
 This page is all about changes to the core vanilla Minecraft functions that are present on MCAtlas.
 
-***
-
 ## Loot Tables
 * Beetroots are dropped by Zombies from time to time.
 * Slime balls are also dropped by Zombies.
