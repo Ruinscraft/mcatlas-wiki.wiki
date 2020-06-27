@@ -9,7 +9,7 @@ The shop is currently going through some changes and will be up as soon as we fi
 
 **A resident left my town and left locked chests in the town, how could I remove these?**
 
-You can remove locked chests and other locked blocks by using the command `/plot clear`. It's important to note that running this command will remove signs in the chunk you're currently in.
+If you are mayor, you can destroy their signs. If you are a high rank in the town like Landlord or Assistant, you can remove locked chests and other locked blocks by using the command `/plot clear`. It's important to note that running this command will remove signs in the chunk you're currently in.
 
 ***
 
