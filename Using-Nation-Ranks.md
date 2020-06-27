@@ -12,8 +12,7 @@ To change the Nation's capital, use the command `/n set capital (townname)` -- t
 * Has all nation related abilities.
 
 ### CoKing:
-* Has all nation related abilities, besides being able to merge the nation. This means they have essentially the same abilities as Mayor.
-
+* Has all nation related abilities, besides being able to merge the nation. This means they have essentially the same abilities as King.
 ### Assistant:
 * Can withdraw gold from the bank.
 * Can set Lord/Trusted ranks.
