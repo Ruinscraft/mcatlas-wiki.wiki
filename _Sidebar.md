@@ -10,7 +10,7 @@
 * [Vanilla Changes](Vanilla-Changes)
 * [Sponsor](Sponsor)
 * [Voting](Voting)
-
+* [The End](The-End)
 ### Town Help
 * [Creating a Town](Creating-a-Town)
 * [Claiming Land](Claiming-Land)
