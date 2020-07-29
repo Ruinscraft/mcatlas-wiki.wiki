@@ -1,6 +1,6 @@
 ## Dynmap Commands
 
-MCAtlas has a dynmap (dynamic map) which you can find [here](https://mcatlas.net/map/).
+MCATLAS has a dynmap (dynamic map) which you can find [here](https://mcatlas.net/map/).
 
 [Sponsors](Sponsor) have the ability to use these commands:
 
