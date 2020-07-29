@@ -1,10 +1,10 @@
-# Getting started on MCAtlas
+# Getting started on MCATLAS
 
 ## Joining
-Connect to MCAtlas with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
+Connect to MCATLAS with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
 
 ## After Joining
-When you first log on to MCAtlas, you're spawned randomly on a map of the Earth. You can locate where on Earth you are by viewing the [dynmap](https://mcatlas.net/map) or by typing `/whereami` in-game to see where you are related to places in real life.
+When you first log on to MCATLAS, you're spawned randomly on a map of the Earth. You can locate where on Earth you are by viewing the [dynmap](https://mcatlas.net/map) or by typing `/whereami` in-game to see where you are related to places in real life.
 
 MCAtlas features Towns and Nations using the popular plugin, Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
@@ -18,7 +18,7 @@ _Make sure to familiarize yourself with the [rules](https://mcatlas.net/rules)!_
 MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Locking-Blocks)).
 
 ## Joining an Existing Town
-Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on MCAtlas.
+Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on MCATLAS.
 
 In order to join an existing Town, you must ask around in the community. A Town mayor or assistant has to invite you to their town. Towns are always seeking new players because it allows the Town mayor to expand with more claims.
 
