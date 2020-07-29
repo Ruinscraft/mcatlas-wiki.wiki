@@ -1,4 +1,4 @@
-# MCAtlas
+# MCATLAS
 ### [History](https://github.com/Ruinscraft/mcatlas-history/wiki)
 
 ### [General Info](Home)
