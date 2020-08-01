@@ -15,7 +15,7 @@ _Make sure to familiarize yourself with the [rules](https://mcatlas.net/rules)!_
 ***
 
 ## Economy
-MCAtlas has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Locking-Blocks)).
+MCATLAS has a unique economy based on gold ingots. There are no player-based banks or vaults to store them in. The only banks that exist are Town and Nation banks. So keep them in a safe place ([like a locked chest](https://github.com/Ruinscraft/mcatlas-wiki/wiki/Locking-Blocks)).
 
 ## Joining an Existing Town
 Say you want to just get started and not worry about running your own Town. Joining an existing Town is a great option and can really help you get started on MCATLAS.
