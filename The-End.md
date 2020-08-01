@@ -15,6 +15,7 @@ More On End Worlds
 * There can technically be multiple End Worlds loaded at the same time. This can happen if players stay in one End World while it's portal closes and wait until a new portal opens.
 * There is PvP in every End World
 * There is a 30 second PvP grace period upon entering an End World
+* If you fall into the void while in an End World, you will be teleported to the respective Earth world coordinates high in the sky. If you're outside the boundaries of the Earth World coordinates, you will be teleported to the closest edge.
 
 More On End Portals
 -
