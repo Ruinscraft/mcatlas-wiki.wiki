@@ -14,6 +14,7 @@ More On End Worlds
 * There is a buffer time between reboots/player logouts so that the world won't get deleted immediately if the server goes down or you log off.
 * There can technically be multiple End Worlds loaded at the same time. This can happen if players stay in one End World while it's portal closes and wait until a new portal opens.
 * There is PvP in every End World
+* There is a 30 second PvP grace period upon entering an End World
 
 More On End Portals
 -
