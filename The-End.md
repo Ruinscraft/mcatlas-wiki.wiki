@@ -4,7 +4,7 @@ You can only get to an End World with an End Portal. End Portals open randomly e
 
 How To Find an End Portal
 -
-End portals spawn randomly in the Earth World. You'll have to track them down by either following where lightning strikes or by using Eyes of Ender.
+End portals spawn randomly in the Earth World. You'll have to track them down by either following where lightning strikes or by using Eyes of Ender. If an Eye of Ender points directly at the ground, this means there is no End Portal currently open.
 
 More On End Worlds
 -
