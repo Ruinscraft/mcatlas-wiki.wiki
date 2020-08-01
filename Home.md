@@ -6,7 +6,7 @@ Connect to MCATLAS with `play.mcatlas.net`. Add this as a server to your Minecra
 ## After Joining
 When you first log on to MCATLAS, you're spawned randomly on a map of the Earth. You can locate where on Earth you are by viewing the [dynmap](https://mcatlas.net/map) or by typing `/whereami` in-game to see where you are related to places in real life.
 
-MCAtlas features Towns and Nations using the popular plugin, Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
+MCATLAS features Towns and Nations using the popular plugin, Towny. You're encouraged to either join an existing Town or create your own. There is no other way to protect land other than towns.
 
 You can teleport around to public towns with `/t spawn <town name>`.
 
