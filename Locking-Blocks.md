@@ -10,6 +10,7 @@ Now that you have locked the block, you are the only one who can use it. To allo
 
 ## More information
 * Town mayors can destroy locks within their town.
+* Allow an entire town access a locked block by adding the town name
 * There is a maximum of 4 lines on a sign.
 * Locks can only be placed within a town. If you're in the wilderness, your items are unprotected!
 * Right-click (do not shift-click) on the same block, in a different part of the block, with another sign to add more users using the same method as covered in the previous section (this can be done multiple times).
