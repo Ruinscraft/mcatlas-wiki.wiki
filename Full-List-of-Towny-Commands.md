@@ -17,7 +17,7 @@
 
 `/t deposit {$}` - Adds money from player to the town bank.
 
-`/t withdrawal {$}` - Removes money from townbank.
+`/t withdraw {$}` - Removes money from townbank.
 
 `/t rank {add/remove}` - {playername} {VIP/Helper/Assistant} - Grants or removes a rank to a resident of the town.
 
