@@ -1,11 +1,8 @@
 # Frequently asked Questions
-**When is war and the end going to be added?**
+**When is war going to be added?**
 
-These are commonly requested features which could potentially be added at a later date. We can't 100% say that either of these features will ever be added to MCAtlas.
+This is a commonly requested feature which could potentially be added at a later date. We can't 100% say that this feature will ever be added to MCAtlas.
 
-**When will sponsor be available to buy in the shop?**
-
-The shop is currently going through some changes and will be up as soon as we finish. However, there's no time estimate as to when it should be done just know it's in the works.
 
 **A resident left my town and left locked chests in the town, how could I remove these?**
 
