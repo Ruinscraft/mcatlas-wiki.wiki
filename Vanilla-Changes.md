@@ -19,4 +19,4 @@ This page is all about changes to the core vanilla Minecraft functions that are 
 * Donkeys, mules, and llamas are disabled due to a dupe exploit.
 * Beds do not explode when placing them in the nether.
 ## Lilypads
-Lilypads can be obtained with sugarcane and vines. Simply drop a stack of each into water, and a lilypad will grow!
+Lilypads can be obtained with sugarcane and vines. Simply drop a stack of each together into water, and a lilypad will soon grow!
