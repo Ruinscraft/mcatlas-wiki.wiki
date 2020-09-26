@@ -11,7 +11,7 @@ This page is all about changes to the core vanilla Minecraft functions that are 
 * Ink sacs drop more frequently from squids.
 * Ghast tears drop more frequently from ghasts.
 * Pigmen drop blaze rods.
-* Breeding pigs allows them to rarely spawn with a saddle on them.
+* A baby pig (from breeding) will rarely spawn with a saddle on them.
 * Shearing a sheep will sometimes grant you string
 ## Miscellaneous
 * If you find yourself dying a lot. Your death messages won't display as often.
