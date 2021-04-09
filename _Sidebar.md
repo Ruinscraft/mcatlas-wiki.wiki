@@ -1,6 +1,5 @@
 # MCATLAS
 
-# 
 ---------------------------
 [The History of MCAtlas: Towns, Nations, and Players](https://github.com/Ruinscraft/mcatlas-history/wiki)
 ---------------------------
