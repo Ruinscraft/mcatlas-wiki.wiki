@@ -1,4 +1,4 @@
-Chest shops are an easy a scam-proof way of buying things in MCAtlas, 
+Chest shops are an easy scam-proof way of buying things in MCAtlas, 
 
 ## How to Create a Chest Shop​:
 
