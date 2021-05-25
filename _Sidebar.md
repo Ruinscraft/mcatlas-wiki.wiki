@@ -15,6 +15,8 @@
 * [Sponsor](Sponsor)
 * [Voting](Voting)
 * [The End](The-End)
+* [Chest Shops](Chest-Shops)
+
 ### Town Help
 * [Creating a Town](Creating-a-Town)
 * [Claiming Land](Claiming-Land)
