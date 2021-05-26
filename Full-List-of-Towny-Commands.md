@@ -15,11 +15,15 @@
 
 `/t unclaim` - Mayor command to unclaim the townblock in which you stand.
 
+`/t merge {townname}` - Mayor command to send a merge request to towns that are near
+
+`/t buy bonus (amount)` - Mayor command to buy more claim blocks
+
 `/t deposit {$}` - Adds money from player to the town bank.
 
 `/t withdraw {$}` - Removes money from townbank.
 
-`/t rank {add/remove}` - {playername} {VIP/Helper/Assistant} - Grants or removes a rank to a resident of the town.
+`/t rank {add/remove}` - {playername} {Trusted/Landlord/Assistant/Comayor} - Grants or removes a rank to a resident of the town.
 
 `/t set board {message}` - Sets message seen by residents upon logging in.
 
@@ -31,13 +35,13 @@
 
 `/t set name {name}` - Change your town's name.
 
-`/t set perm {resident/ally/outsider} {build/destroy/switch/itemuse} {on/off}` - Gives permissions to build/destroy/switch/itemuse (It's recommended to turn build and destroy off for outsiders to prevent griefing).
+`/t set perm {resident/nation/ally/outsider} {build/destroy/switch/itemuse} {on/off}` - Gives permissions to build/destroy/switch/itemuse (It's recommended to turn build and destroy off for outsiders to prevent griefing).
 
 `/t set taxes {$}` - Sets taxes collected from each resident daily. Also sets percentage if taxpercent is toggled on.
 
 `/t toggle explosion` - Turn on/off explosions in town.
 
-`/t toggle fire` - Turn on/off firespread in town.
+`/t toggle fire` - Turns on/off the ability to place fire in town.
 
 `/t toggle mobs` - Turn on/off hostile mobspawning in town.
 
