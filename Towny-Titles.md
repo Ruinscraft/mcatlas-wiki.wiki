@@ -5,7 +5,7 @@ You can also set a surname for nation and town residents. You can change a town'
 
 Below are the predetermined titles:
 ## Mayor & Town Titles
-Depending on the amount of players a town has, a mayor gets a different title and a town gets a claim bonus, these titles go as follows:
+Depending on the amount of players a town has, the mayor gets a different title and the Town gets a claim bonus. These titles go as follows:
 * **Hermit** (1 player in town) & **24** town claim limit & **Settlement** town title.
 * **Chief** (2-4 players in town) & **60** town claim limit & **Hamlet** town title.
 * **Baron Von** (5-9 players in town) & **160** town claim limit & **Village** town title.
@@ -16,10 +16,10 @@ Depending on the amount of players a town has, a mayor gets a different title an
 * **Lord** (50-99 players in town) & **670** town claim limit & **Metropolis** town title.
 * **Megaman** (100+ players in town) & **790** town claim limit & **Holycrapolis** town title.
 
-Note: Towns start off with 16 claims and these starting claims are not counted towards the town or nation bonus.
+Note: Towns start off with 16 claims and these starting claims are not counted towards the Town or Nation bonus.
 
 ## King Titles & Nation Titles
-Depending on the amount of players a nation has, a king gets a different predetermined title and the nation gets a nation bonus (increase in town claims) & title, the nation leader's title, nation bonus and nation title go as follows:
+Depending on the amount of players a nation has, the king gets a different predetermined title and the nation gets a new title and nation bonus (increase in town claims for each Town in the nation). The nation leader's title, nation bonus and nation title go as follows:
 
 * **Leader** (1-9 player in nation) & **40** town claim limit bonus & **Land of (nation_name)** nation title.
 * **Count** (10-19 players in nation) & **60** nation bonus & **Federation of (nation_name)** nation title.
