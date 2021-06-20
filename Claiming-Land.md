@@ -15,6 +15,9 @@ Typing the command `/town claim ?` ingame shows all of the subcommands of /town 
 ## Determining your Amount of Claims
 The maximum amount of claims for a single town is determined by the number of residents that reside there. This amount can be increased by joining/creating a nation, and gaining a NationBonus, which increments as you reach certain population goals.
 
+## Purchasing a Higher Claim Limit
+If you've hit the maximum amount of claims you can claim, you can increase your claim limit with `/t buy`. Cost information is listed when you type that command. Increasing town claim limit is done with `/town buy bonus <number of additional claims>`. (This is usually expensive and should be done when you need a lot of land!)
+
 ## More information
 * You can see your town claims on the live map by typing `/map` ingame and clicking the link.
 * You can see chunk borders ingame by pressing the key combination `F3 + G`.
