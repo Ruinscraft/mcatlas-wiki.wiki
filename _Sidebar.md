@@ -41,6 +41,7 @@
 * [Appealing a Ban or Mute](Appealing-a-Ban-or-Mute)
 * [FAQ](FAQ)
 * [Software](Software)
+* [Mapart](Mapart)
 
 ### External Links
 * [MCAtlas Website](https://mcatlas.net)
