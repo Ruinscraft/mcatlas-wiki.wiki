@@ -6,15 +6,15 @@ You can also set a surname for nation and town residents. You can change a town'
 Below are the predetermined titles:
 ## Mayor & Town Titles
 Depending on the amount of players a town has, the mayor gets a different title and the Town gets a claim bonus. These titles go as follows:
-* **Hermit** (1 player in town) & **24** town claim limit & **Settlement** town title.
-* **Chief** (2-4 players in town) & **60** town claim limit & **Hamlet** town title.
-* **Baron Von** (5-9 players in town) & **160** town claim limit & **Village** town title.
-* **Viscount** (10-19 players in town) & **275** town claim limit & **Town** town title.
-* **Count Von** (20-29 players in town) & **380** town claim limit & **Large Town** town title.
-* **Earl** (30-39 players in town) & **480** town claim limit & **City** town title.
-* **Duke** (40-49 players in town) & **570** town claim limit & **Large City** town title.
-* **Lord** (50-99 players in town) & **670** town claim limit & **Metropolis** town title.
-* **Megaman** (100+ players in town) & **790** town claim limit & **Holycrapolis** town title.
+* **Hermit** (1 player in town) & **30** town claim limit & **Settlement** town title.
+* **Chief** (2-4 players in town) & **75** town claim limit & **Hamlet** town title.
+* **Baron Von** (5-9 players in town) & **180** town claim limit & **Village** town title.
+* **Viscount** (10-19 players in town) & **300** town claim limit & **Town** town title.
+* **Count Von** (20-29 players in town) & **400** town claim limit & **Large Town** town title.
+* **Earl** (30-39 players in town) & **500** town claim limit & **City** town title.
+* **Duke** (40-49 players in town) & **600** town claim limit & **Large City** town title.
+* **Lord** (50-99 players in town) & **700** town claim limit & **Metropolis** town title.
+* **Megaman** (100+ players in town) & **850** town claim limit & **Holycrapolis** town title.
 
 Note: Towns start off with 16 claims and these starting claims are not counted towards the Town or Nation bonus.
 
