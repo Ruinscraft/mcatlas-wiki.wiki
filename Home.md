@@ -1,5 +1,8 @@
 # Getting started on MCATLAS
 
+## Shutdown
+MCATLAS has been shutdown as of Dec. 2021.
+
 ## Joining
 Connect to MCATLAS with `play.mcatlas.net`. Add this as a server to your Minecraft Multiplayer list.
 
