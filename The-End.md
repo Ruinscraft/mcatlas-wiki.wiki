@@ -2,6 +2,7 @@
 -
 You can only get to an End World with an End Portal. End Portals open randomly every 12-24 hours and stay open for 1 hour. There is a new End World each time an End Portal spawns. This means there will be a new dragon fight, new resources to loot, etc. The End World gets deleted once all players have left the world.
 
+
 How To Find an End Portal
 -
 End portals spawn randomly in the Earth World. You'll have to track them down by either following where lightning strikes or by using Eyes of Ender. If an Eye of Ender points directly at the ground, this means there is no End Portal currently open.
