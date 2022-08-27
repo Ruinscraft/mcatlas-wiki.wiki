@@ -2,6 +2,7 @@
 
 MCATLAS has a dynmap (dynamic map) which you can find [here](https://mcatlas.net/map/).
 
+
 [Sponsors](Sponsor) have the ability to use these commands:
 
 `/dynmap hide` - This makes you invisible on the dynamic map.
